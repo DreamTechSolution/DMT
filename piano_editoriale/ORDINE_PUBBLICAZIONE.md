@@ -60,3 +60,7 @@ Il giorno della pubblicazione: ricontrollare cifre e date nel video; dopo la par
 | mer 2/12 | SEMPREVERDE | L'IA ti ruberà il lavoro? | pronto |
 | gio 3/12 | ATTUALE | Deutsche Bank (se non già pubblicata) oppure Bolla IA aggiornata | decidere il 2/12 |
 | ven 4/12 | SEMPREVERDE | BlackRock | da produrre il 1-2/12 |
+
+### Aggiornamento 30/11
+- Saltati per ora (da riprogrammare): Comprare all'IPO conviene?, Inflazione al 5,5% (scade col dato Istat di novembre).
+- lun 30/11: L'IA ti ruberà il lavoro? (sempreverde) · mar 1/12: Crypto aggiornato (attuale) · gio 3/12: Deutsche Bank · ven 4/12: BlackRock.
