@@ -1,0 +1,2 @@
+- buffett_2015_pd.jpg — "Warren Buffett at the 2015 SelectUSA Investment Summit", U.S. Department of Commerce, pubblico dominio (Wikimedia Commons).
+- buffett_ku_ccbysa.jpg — "Warren Buffett KU Visit", foto di Mark Hirschey, licenza CC BY-SA 2.0 (Wikimedia Commons). Credito mostrato a schermo.
