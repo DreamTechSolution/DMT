@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="it"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&display=block" rel="stylesheet">
+<link href="../fonts/fonts.css" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#121014}
@@ -21,7 +21,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#121014}
 </div>
 <script>
 const V={
- p1:{tag:'PARTE 1 DI 2',t1:'BTP QUASI<br>AL 4,5%',t2b:'PERCHÉ RENDE COSÌ TANTO',viz:'board'},
+ p1:{tag:'PARTE 1 DI 2',t1:'BTP SOPRA<br>IL 4%',t2b:'PERCHÉ RENDE COSÌ TANTO',viz:'board'},
  p2:{tag:'PARTE 2 DI 2',t1:'BTP O CONTO<br>DEPOSITO?',t2b:'IL CONFRONTO, CONTI ALLA MANO',viz:'rcpt'}
 };
 const v=V[new URLSearchParams(location.search).get('v')||'p2'];
@@ -31,7 +31,7 @@ document.getElementById('c').style.background='radial-gradient(ellipse at 50% 45
 document.getElementById('tag').style.background='#26405f';
 let h='';
 if(v.viz==='board'){
- [...'4,47%'].forEach((c,i)=>{const w=c===','?70:c==='%'?150:118;const x=[200,325,402,527,652][i];h+=`<rect x="${x}" y="80" width="${w}" height="190" rx="14" fill="#1b2536"/><text x="${x+w/2}" y="235" text-anchor="middle" font-family="Archivo Black" font-size="140" fill="#f3ebde">${c}</text><line x1="${x}" y1="175" x2="${x+w}" y2="175" stroke="#0a1424" stroke-width="4"/>`});
+ [...'4,17%'].forEach((c,i)=>{const w=c===','?70:c==='%'?150:118;const x=[200,325,402,527,652][i];h+=`<rect x="${x}" y="80" width="${w}" height="190" rx="14" fill="#1b2536"/><text x="${x+w/2}" y="235" text-anchor="middle" font-family="Archivo Black" font-size="140" fill="#f3ebde">${c}</text><line x1="${x}" y1="175" x2="${x+w}" y2="175" stroke="#0a1424" stroke-width="4"/>`});
  h+=`<text x="540" y="350" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="34" fill="#8fa3c0">BTP 10 ANNI · 19/11/2026</text>`;
 }else{
  [['BTP','330 €','#3ccf6e',300],['CONTO DEP.','276 €','#ff5a5a',780]].forEach(([n,v2,c,x])=>{h+=`<rect x="${x-200}" y="40" width="400" height="300" rx="14" fill="#fffdf7"/><text x="${x}" y="120" text-anchor="middle" font-family="Archivo Black" font-size="48" fill="#141215">${n}</text><text x="${x}" y="200" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#8a7a6c">NETTO</text><text x="${x}" y="290" text-anchor="middle" font-family="Archivo Black" font-size="88" fill="${c==='#3ccf6e'?'#1f8a4c':'#c94f2a'}">${v2}</text>`});

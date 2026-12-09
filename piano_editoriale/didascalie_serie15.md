@@ -4,9 +4,9 @@
 ---
 
 ## BTP — Parte 1
-Il BTP a 10 anni rende quasi il 4,5%. Perché così tanto? 🇮🇹
+Arriva la tredicesima: il BTP a 10 anni rende più del 4%. Perché così tanto? 🇮🇹
 
-▪️ 19 novembre 2026: BTP 10 anni al 4,47%, spread con la Germania a 107 punti base (il 20 novembre ha chiuso a circa 110).
+▪️ 9 dicembre 2026: BTP 10 anni al 4,17%, spread con la Germania intorno ai 100 punti base.
 ▪️ Cos'è un BTP: un prestito che fai allo Stato. Ogni 6 mesi ti paga una cedola (gli interessi) e alla scadenza ti restituisce il capitale.
 ▪️ Motivo 1, l'inflazione: in Italia a ottobre è salita al 5,5%, spinta dall'energia (Istat).
 ▪️ Motivo 2, la BCE: nel 2026 ha alzato i tassi due volte, a giugno e a settembre. Il tasso sui depositi è al 2,50%.
@@ -14,7 +14,7 @@ Il BTP a 10 anni rende quasi il 4,5%. Perché così tanto? 🇮🇹
 
 👉 Meglio un BTP o un conto deposito? Te lo spiego nella parte 2.
 
-Fonti: ANSA, Istat (prezzi al consumo, 17/11/2026), BCE.
+Fonti: ANSA e Teleborsa (9/12/2026), Istat (prezzi al consumo, 17/11/2026), BCE.
 Contenuto informativo, non è consulenza finanziaria.
 
 #BTP #Spread #TitoliDiStato #Risparmio #Finanza
