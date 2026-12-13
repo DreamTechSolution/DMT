@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<link href="../fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="durs2.js"></script>
+<script>window.ORDER=['I','A','B','C','D','F','G','H','Z'];</script>
+<script src="hook.js"></script>
+<script src="engine.js"></script>
+</head><body><div id="stage">
+<!-- A Italy: rata vs affitto -->
+<div class="scene" id="A" style="background:#10140f">
+ <div class="abs mono" id="Ak" style="top:300px;font-size:30px;font-weight:700;letter-spacing:5px;color:#c8e66e">ITALIA · MEDIA · 80 m² · ~180.000 €</div>
+ <div class="abs mono" id="Ap" style="top:360px;font-size:26px;font-weight:700;color:#bdb3a6">mutuo 80% · 25 anni · 4%</div>
+ <svg id="As" width="1080" height="760" style="position:absolute;left:0;top:430px"></svg>
+</div>
+<!-- B upfront -->
+<div class="scene" id="B" style="background:#10140f">
+ <div class="abs bold" id="Ba" style="top:300px;font-size:80px;color:#fff;line-height:1">PRIMA DI FIRMARE<br><span style="color:#ffb347">TI SERVONO</span></div>
+ <div class="abs bold" id="Bn" style="top:520px;font-size:150px;color:#ffb347;letter-spacing:-6px">~<span id="Bnv">0</span> €</div>
+ <div class="abs" id="Bl" style="top:740px;display:flex;flex-direction:column;gap:18px"></div>
+</div>
+<!-- C model result -->
+<div class="scene" id="C" style="background:#0e1118">
+ <div class="abs mono" id="Ck" style="top:300px;font-size:30px;font-weight:700;letter-spacing:5px;color:#7ee0ff">IL MODELLO</div>
+ <div class="abs" id="Cl" style="top:360px;width:960px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;white-space:normal"></div>
+ <svg id="Cs" width="1080" height="520" style="position:absolute;left:0;top:640px"></svg>
+ <div class="abs bold" id="Cr" style="top:1170px;font-size:64px;color:#fff;line-height:1.05">CONVIENE SE RESTI<br><span style="color:#c8e66e">ALMENO 4 ANNI</span></div>
+</div>
+<!-- D Milan -->
+<div class="scene" id="D" style="background:#14100e">
+ <div class="abs bold" id="Da" style="top:290px;font-size:110px;color:#fff;letter-spacing:-4px">MILANO</div>
+ <div class="abs mono" id="Dk" style="top:420px;font-size:30px;font-weight:700;letter-spacing:4px;color:#bdb3a6">80 m² · ~450.000 €</div>
+ <svg id="Ds" width="1080" height="780" style="position:absolute;left:0;top:490px"></svg>
+</div>
+<!-- F Milan breakeven -->
+<div class="scene" id="F" style="background:#14100e">
+ <div class="abs mono" id="Fk" style="top:300px;font-size:30px;font-weight:700;letter-spacing:4px;color:#ffb347">MILANO · PRIMA DI FIRMARE</div>
+ <div class="abs bold" id="Fn" style="top:360px;font-size:130px;color:#ffb347;letter-spacing:-5px">~135.000 €</div>
+ <div class="abs mono" id="Fq" style="top:560px;font-size:30px;font-weight:700;letter-spacing:4px;color:#bdb3a6">COMPRARE CONVIENE DOPO…</div>
+ <svg id="Fs" width="1080" height="560" style="position:absolute;left:0;top:620px"></svg>
+</div>
+<!-- G rule -->
+<div class="scene" id="G" style="background:#0e1118">
+ <div class="abs mono" id="Gk" style="top:300px;font-size:30px;font-weight:700;letter-spacing:5px;color:#7ee0ff">LA REGOLA VELOCE</div>
+ <div class="abs bold" id="Gf" style="top:360px;font-size:64px;color:#fff;line-height:1.05">PREZZO ÷<br>AFFITTO DI UN ANNO</div>
+ <svg id="Gs" width="1080" height="640" style="position:absolute;left:0;top:560px"></svg>
+</div>
+<!-- H what numbers don't say -->
+<div class="scene" id="H" style="background:#10140f">
+ <div class="abs bold" id="Ha" style="top:290px;font-size:76px;color:#fff;line-height:1.05">QUELLO CHE I NUMERI<br><span style="color:#c8e66e">NON DICONO</span></div>
+ <div class="abs" id="Hl" style="top:520px;display:flex;flex-direction:column;gap:22px"></div>
+ <div class="abs" id="Hd" style="top:1120px"><div class="mono" style="font-size:32px;color:#f3ebde;border:3px solid #f3ebde;border-radius:12px;padding:16px 26px;font-weight:700">⚠ Questo non è un consiglio finanziario.</div></div>
+</div>
+<!-- Z -->
+<div class="scene" id="Z" style="background:#10140f">
+ <div class="abs" id="Zs" style="top:330px"><svg width="200" height="240" viewBox="0 0 200 240"><path id="Zbm" d="M30 20 h140 v200 l-70 -50 l-70 50 z" stroke="#f3ebde" stroke-width="12" fill="none" stroke-linejoin="round"/></svg></div>
+ <div class="abs bold" id="Za" style="top:640px;font-size:110px;color:#fff;line-height:1">TU COMPRI<br><span style="color:#c8e66e">O AFFITTI?</span></div>
+ <div class="abs serif" id="Zb" style="top:900px;font-size:58px;color:#f3ebde">rifai i conti con la tua città 👇</div>
+</div>
+<div class="grain"></div><div class="vig"></div>
+</div>
+<script>
+const LIME='#c8e66e',AMB='#ffb347',CY='#7ee0ff',RED='#ff5a5a';
+const bars=(t,a,b,la,lb,va,vb,t0,max)=>{let h='';const H=440;const ka=eio(P(t,t0,t0+1.2)),kb=eio(P(t,t0+2.4,t0+3.6));
+ const bar=(x,v,k,c,l)=>{const hh=H*v/max*k;return `<rect x="${x-120}" y="${520-hh}" width="240" height="${hh}" rx="16" fill="${c}"/><text x="${x}" y="${500-hh}" text-anchor="middle" font-family="Archivo Black" font-size="64" fill="#fff" opacity="${cl(k*2)}">${fmt(Math.round(v*k/10)*10)} €</text><text x="${x}" y="580" text-anchor="middle" font-family="Archivo Black" font-size="44" fill="${c}">${l}</text>`};
+ h+=`<line x1="120" y1="520" x2="960" y2="520" stroke="#3a3f36" stroke-width="4"/>`+bar(330,va,ka,a,la)+bar(750,vb,kb,b,lb);
+ h+=`<text x="540" y="650" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="#bdb3a6">AL MESE</text>`;return h};
+R.A=(t,d)=>{ap($('Ak'),t,.1,.3,10);ap($('Ap'),t,2.6,.3,10);$('As').innerHTML=bars(t,LIME,AMB,'RATA','AFFITTO',760,1200,6.4,1300);};
+const BL=[['ANTICIPO 20%','~36.000 €',AMB,1.8],['ATTO, AGENZIA, IMPOSTE ~10%','~18.000 €',AMB,3.4]];
+R.B=(t,d)=>{pop($('Ba'),t,.1,.4);pop($('Bn'),t,1.0,.4);$('Bnv').textContent=fmt(Math.round(50000*eo(P(t,1.0,2.6))/1000)*1000);
+ $('Bl').innerHTML=BL.map(([a,b,c,t0])=>{const k=eback(P(t,t0,t0+.45));return `<div style="opacity:${cl(k*3)};transform:scale(${.4+.6*k});width:860px;background:#1f1a10;border:3px solid ${c};border-radius:20px;padding:20px 28px;display:flex;justify-content:space-between;align-items:center"><div class="mono" style="font-size:30px;font-weight:700;color:${c}">${a}</div><div class="bold" style="font-size:44px;color:#fff;letter-spacing:-1px">${b}</div></div>`}).join('');};
+const CL=[['rata',.6],['manutenzione 1%',1.2],['valore casa',1.8],['inquilino investe al 3%',3.2],['affitto +2%/anno',4.0]];
+R.C=(t,d)=>{ap($('Ck'),t,.1,.3,10);$('Cl').innerHTML=CL.map(([n,t0])=>{const k=eback(P(t,t0,t0+.4));return `<div class="mono" style="opacity:${cl(k*3)};transform:scale(${.3+.7*k});font-size:30px;font-weight:700;color:#0e1118;background:${CY};padding:12px 22px;border-radius:40px">${n}</div>`}).join('');
+ let h='';const x0=120,x1=960,yrs=12,X=y=>x0+(x1-x0)*y/yrs;const k=eio(P(t,5.6,8.0))*yrs;
+ h+=`<line x1="${x0}" y1="300" x2="${x1}" y2="300" stroke="#3a4256" stroke-width="6"/>`;for(let y=0;y<=yrs;y+=2)h+=`<text x="${X(y)}" y="350" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="26" fill="#6a7486">${y}</text>`;
+ h+=`<rect x="${x0}" y="270" width="${Math.min(k,4)/yrs*(x1-x0)}" height="60" fill="${AMB}" opacity=".85"/>`;if(k>4)h+=`<rect x="${X(4)}" y="270" width="${(k-4)/yrs*(x1-x0)}" height="60" fill="${LIME}"/>`;
+ h+=`<text x="${X(2)}" y="240" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="26" fill="${AMB}" opacity="${P(t,6.0,6.4)}">MEGLIO AFFITTO</text><text x="${X(8)}" y="240" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="26" fill="${LIME}" opacity="${P(t,7.4,7.8)}">MEGLIO COMPRARE</text>`;
+ const kp=P(t,7.2,7.6);h+=`<line x1="${X(4)}" y1="200" x2="${X(4)}" y2="400" stroke="#fff" stroke-width="5" stroke-dasharray="10 8" opacity="${kp}"/><text x="${X(4)}" y="440" text-anchor="middle" font-family="Archivo Black" font-size="40" fill="#fff" opacity="${kp}">~4 ANNI</text><text x="540" y="110" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="#bdb3a6" opacity="${P(t,5.4,5.8)}">ANNI DI PERMANENZA</text>`;
+ $('Cs').innerHTML=h;pop($('Cr'),t,8.4,.45);};
+R.D=(t,d)=>{pop($('Da'),t,.1,.4);ap($('Dk'),t,1.0,.35,10);$('Ds').innerHTML=bars(t,AMB,RED,'AFFITTO','RATA',1800,1920,3.4,2100)+`<text x="540" y="750" text-anchor="middle" font-family="Archivo Black" font-size="54" fill="${RED}" opacity="${P(t,9.4,9.8)}">RATA &gt; AFFITTO</text>`;};
+R.F=(t,d)=>{ap($('Fk'),t,.1,.3,10);pop($('Fn'),t,.4,.4);ap($('Fq'),t,3.0,.35,10);let h='';
+ const rows=[['SE I PREZZI SALGONO DEL 2% L\'ANNO',7,LIME,4.6],['SE SALGONO DELL\'1%',11,AMB,5.6],['SE RESTANO FERMI',18,RED,6.6]];
+ rows.forEach(([l,y,c,t0],i)=>{const k=eio(P(t,t0,t0+.8));const w=540*y/18*k;const yy=60+i*160;
+  h+=`<text x="120" y="${yy}" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="#bdb3a6" opacity="${cl(k*3)}">${l}</text><rect x="120" y="${yy+20}" width="${w}" height="70" rx="14" fill="${c}"/><text x="${140+w}" y="${yy+75}" font-family="Archivo Black" font-size="54" fill="#fff" opacity="${k}">${y} ANNI</text>`});
+ $('Fs').innerHTML=h;};
+R.G=(t,d)=>{ap($('Gk'),t,.1,.3,10);pop($('Gf'),t,.6,.45);let h='';const X=v=>120+v*840/30;
+ const seg=(a,b,c,l,t0)=>{const k=P(t,t0,t0+.5);return `<rect x="${X(a)}" y="120" width="${(X(b)-X(a))*k}" height="80" fill="${c}"/><text x="${(X(a)+X(b))/2}" y="250" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="26" fill="${c}" opacity="${k}">${l}</text>`};
+ h+=seg(0,15,LIME,'COMPRARE',3.4)+seg(15,20,AMB,'DIPENDE',5.4)+seg(20,30,RED,'AFFITTARE',6.0);
+ [0,15,20,30].forEach(v=>{h+=`<text x="${X(v)}" y="100" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="#6a7486" opacity="${P(t,3.4,3.8)}">${v}</text>`});
+ const pin=(v,c,l,t0)=>{const k=eback(P(t,t0,t0+.45));return `<g transform="translate(${X(v)} 300) scale(${k})"><path d="M0 0 L-24 -40 L24 -40 Z" fill="#fff" transform="translate(0 -170) rotate(180)"/><rect x="-100" y="20" width="200" height="140" rx="20" fill="#0e1118" stroke="${c}" stroke-width="5"/><text y="80" text-anchor="middle" font-family="Archivo Black" font-size="36" fill="${c}">${l}</text><text y="135" text-anchor="middle" font-family="Archivo Black" font-size="48" fill="#fff">${String(v).replace('.',',')}</text></g>`};
+ h+=pin(12.3,LIME,'ITALIA',9.8)+pin(21,RED,'MILANO',11.4);$('Gs').innerHTML=h;};
+const HL=[['💼','quanto è sicuro il tuo lavoro',1.6],['🧳','se cambierai città',3.4],['🏡','quanto vale per te la stabilità',4.8]];
+R.H=(t,d)=>{pop($('Ha'),t,.1,.4);$('Hl').innerHTML=HL.map(([e,a,t0])=>{const k=eback(P(t,t0,t0+.45));return `<div style="opacity:${cl(k*3)};transform:scale(${.4+.6*k});width:880px;background:#1a2214;border:3px solid ${LIME};border-radius:22px;padding:22px 28px;display:flex;gap:22px;align-items:center;text-align:left"><div style="font-size:64px">${e}</div><div class="bold" style="font-size:44px;color:#fff;letter-spacing:-1px;white-space:normal;width:700px">${a}</div></div>`}).join('');pop($('Hd'),t,6.8,.45);};
+R.Z=(t,d)=>{const bm=$('Zbm');const k=P(t,.2,.6);bm.setAttribute('fill',k>.9?LIME:'none');bm.setAttribute('stroke',k>.9?LIME:'#f3ebde');pop($('Zs'),t,.05,.4);words($('Zb'),t,1.0,.1);pop($('Za'),t,3.2,.45);};
+</script></body></html>

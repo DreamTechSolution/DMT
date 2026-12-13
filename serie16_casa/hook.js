@@ -1,0 +1,1 @@
+window.HOOKS={"1": {"t1": "COMPRARE<br>O AFFITTARE?", "t2": "AFFITTI +5,6% · MUTUI AL 4%", "fs": null}, "2": {"t1": "DOPO QUANTI ANNI<br>CONVIENE COMPRARE?", "t2": "ITALIA 4 · MILANO 7–18", "fs": null}};
