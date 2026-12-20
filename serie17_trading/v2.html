@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<link href="../fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="durs2.js"></script>
+<script>window.ORDER=['I','A','B','C','D','E','F','G','H','Z'];</script>
+<script src="hook.js"></script>
+<script src="engine.js"></script>
+</head><body><div id="stage">
+<!-- A fund vs ETF costs -->
+<div class="scene" id="A" style="background:#0b0f14">
+ <div class="abs mono" id="Ak" style="top:290px;font-size:30px;font-weight:700;letter-spacing:5px;color:#bdb3a6">COSTO ANNUO MEDIO · FONDI AZIONARI UE</div>
+ <svg id="As" width="1080" height="640" style="position:absolute;left:0;top:360px"></svg>
+ <div class="abs" id="Ab" style="top:1030px"><div class="bold" style="font-size:42px;color:#0b0f14;background:#ff5a5a;padding:14px 26px 4px;border-radius:16px">🇮🇹 IL MERCATO PIÙ CARO D'EUROPA</div></div>
+ <div class="abs mono" id="Af" style="top:1150px;font-size:22px;color:#8a8f96">ESMA, marzo 2026 (dati 2024) · Morningstar, Fund Fee Study 2025</div>
+</div>
+<!-- B unit-linked -->
+<div class="scene" id="B" style="background:#14110a">
+ <div class="abs bold" id="Ba" style="top:290px;font-size:80px;color:#fff;line-height:1">POLIZZE<br><span style="color:#f2c14e">UNIT-LINKED</span></div>
+ <div class="abs mono" id="Bk" style="top:490px;font-size:30px;font-weight:700;letter-spacing:4px;color:#bdb3a6">COSTO TOTALE ANNUO · ITALIA</div>
+ <svg id="Bs" width="1080" height="560" style="position:absolute;left:0;top:550px"></svg>
+ <div class="abs mono" id="Bf" style="top:1150px;font-size:22px;color:#8a857a">IVASS, dati 2024 (riduzione di rendimento) · ESMA 2026</div>
+</div>
+<!-- C distribution share -->
+<div class="scene" id="C" style="background:#0b0f14">
+ <div class="abs mono" id="Ck" style="top:290px;font-size:30px;font-weight:700;letter-spacing:4px;color:#bdb3a6">DI OGNI EURO DI COSTI DI UN FONDO</div>
+ <svg id="Cs" width="1080" height="560" style="position:absolute;left:0;top:350px"></svg>
+ <div class="abs" id="Cr" style="top:930px"><div class="bold" style="font-size:56px;color:#0b0f14;background:#f2c14e;padding:14px 30px 4px;border-radius:16px">= RETROCESSIONI</div></div>
+ <div class="abs" id="Cx" style="top:1070px"><div style="width:860px;border:5px solid #ff5a5a;border-radius:18px;padding:16px 24px;text-align:center;transform:rotate(-3deg)"><div class="mono" style="font-size:28px;font-weight:700;color:#ff5a5a;letter-spacing:2px">PARLAMENTO EUROPEO · 12/11/2026</div><div class="bold" style="font-size:52px;color:#ff5a5a">RIFORMA SUI COSTI BOCCIATA</div></div></div>
+ <div class="abs mono" id="Cf" style="top:1290px;font-size:22px;color:#8a8f96">ESMA, costi totali degli OICVM, novembre 2025 · media UE</div>
+</div>
+<!-- D bank of italy ranking -->
+<div class="scene" id="D" style="background:#0e1118">
+ <div class="abs mono" id="Dk" style="top:290px;font-size:30px;font-weight:700;letter-spacing:4px;color:#7ee0ff">STUDIO BANCA D'ITALIA · 1.860 FONDI</div>
+ <div class="abs bold" id="Da" style="top:340px;font-size:76px;color:#fff">CHI RENDE DI PIÙ?</div>
+ <svg id="Ds" width="1080" height="620" style="position:absolute;left:0;top:450px"></svg>
+ <div class="abs mono" id="Df" style="top:1110px;font-size:22px;color:#8a8f96">Albareto et al., Temi di discussione n. 1272, 2020 · dati 2006–2017</div>
+</div>
+<!-- E why -->
+<div class="scene" id="E" style="background:#0e1118">
+ <div class="abs bold" id="Ea" style="top:290px;font-size:76px;color:#fff;line-height:1">NON È LA<br><span style="color:#7ee0ff">BRAVURA</span></div>
+ <svg id="Es" width="1080" height="560" style="position:absolute;left:0;top:480px"></svg>
+ <div class="abs serif" id="Et" style="top:1060px;width:900px;font-size:44px;color:#f3ebde;white-space:normal">es. comprare titoli delle aziende a cui la banca presta soldi</div>
+</div>
+<!-- F benchmark -->
+<div class="scene" id="F" style="background:#140c0c">
+ <div class="abs" id="Fb" style="top:290px"><div style="width:880px;background:#1f1414;border:3px solid #f3ebde;border-radius:22px;padding:20px 28px;text-align:left"><div class="bold" style="font-size:52px;color:#fff">BENCHMARK</div><div class="mono" style="font-size:28px;font-weight:700;color:#bdb3a6">= l'indice di riferimento del fondo</div></div></div>
+ <div class="abs mono" id="Fk" style="top:500px;font-size:30px;font-weight:700;letter-spacing:4px;color:#ffb3a8">FONDI AZIONARI ATTIVI EUROPEI · 10 ANNI</div>
+ <svg id="Fs" width="1080" height="300" style="position:absolute;left:0;top:560px"></svg>
+ <div class="abs bold" id="Fn" style="top:860px;font-size:140px;color:#ff5a5a;letter-spacing:-5px">97%</div>
+ <div class="abs mono" id="Fn2" style="top:1020px;font-size:36px;font-weight:700;color:#fff">HA FATTO PEGGIO DEL PROPRIO INDICE</div>
+ <div class="abs mono" id="Ff" style="top:1110px;font-size:22px;color:#8a7a78">S&amp;P Dow Jones Indices, SPIVA Europe, fine 2025</div>
+</div>
+<!-- G cost drag -->
+<div class="scene" id="G" style="background:#0b0f14">
+ <div class="abs mono" id="Gk" style="top:290px;font-size:30px;font-weight:700;letter-spacing:4px;color:#c8e66e">INTERESSE COMPOSTO AL CONTRARIO</div>
+ <div class="abs mono" id="Gk2" style="top:345px;font-size:28px;font-weight:700;letter-spacing:2px;color:#bdb3a6">10.000 € · 6% LORDO L'ANNO · 30 ANNI</div>
+ <svg id="Gs" width="1080" height="700" style="position:absolute;left:0;top:400px"></svg>
+ <div class="abs mono" id="Gf" style="top:1140px;font-size:22px;color:#8a8f86">Esempio teorico: rendimento costante, costi annui sul capitale, senza tasse</div>
+</div>
+<!-- H checklist -->
+<div class="scene" id="H" style="background:#0b0f14">
+ <div class="abs bold" id="Ha" style="top:290px;font-size:80px;color:#fff">PRIMA DI FIRMARE</div>
+ <div class="abs" id="Hl" style="top:430px;display:flex;flex-direction:column;gap:26px"></div>
+ <div class="abs mono" id="Hd" style="top:1080px;font-size:30px;font-weight:700;color:#ff5a5a">⚠ Questo non è un consiglio finanziario.</div>
+</div>
+<!-- Z comments -->
+<div class="scene" id="Z" style="background:#0b0f14">
+ <div class="abs bold" id="Za" style="top:300px;font-size:84px;color:#fff;line-height:1">I TUOI SOLDI<br><span style="color:#c8e66e">CHI LI GESTISCE?</span></div>
+ <div class="abs" id="Zl" style="top:540px;display:flex;flex-wrap:wrap;gap:22px;width:900px;justify-content:center"></div>
+ <div class="abs serif" id="Zb" style="top:900px;font-size:56px;color:#f3ebde">scrivimelo nei commenti 👇</div>
+ <div class="abs" id="Zs" style="top:1010px"><div class="bold" style="font-size:52px;color:#0b0f14;background:#f3ebde;padding:14px 30px 4px;border-radius:16px">🔖 SALVA IL VIDEO</div></div>
+</div>
+<div class="grain"></div><div class="vig"></div>
+</div>
+<script>
+const LIME='#c8e66e',RED='#ff5a5a',CY='#7ee0ff',GOLD='#f2c14e',CREAM='#f3ebde';
+const hbar=(y,label,v,max,c,k,W=760)=>{const w=W*v/max*cl(k);return `<g opacity="${cl(k*3)}"><text x="110" y="${y-18}" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="${CREAM}">${label}</text><rect x="110" y="${y}" width="${Math.max(w,4)}" height="84" rx="12" fill="${c}"/><text x="${130+Math.max(w,4)}" y="${y+60}" font-family="Archivo Black" font-size="56" fill="${c}">${fmt(v*cl(k),2)}%</text></g>`};
+R.A=(t,d)=>{ap($('Ak'),t,.1,.3,10);ap($('Af'),t,2,.4,10);let h='';
+ h+=hbar(120,'FONDO A GESTIONE ATTIVA',1.28,1.6,RED,eio(P(t,5.2,6.4)));
+ h+=hbar(380,'ETF (COPIA L\'INDICE)',0.21,1.6,LIME,eio(P(t,9.4,10.2)));
+ $('As').innerHTML=h;pop($('Ab'),t,11.2,.45,-2,0);};
+R.B=(t,d)=>{pop($('Ba'),t,.2,.45);ap($('Bk'),t,1.6,.35,10);ap($('Bf'),t,3,.4,10);let h='';
+ h+=hbar(60,'ETF',0.21,3.2,LIME,P(t,2.0,2.5)>0?1:0,700);
+ h+=hbar(230,'FONDO ATTIVO',1.28,3.2,RED,P(t,2.4,2.9)>0?1:0,700);
+ h+=hbar(400,'POLIZZA UNIT-LINKED',2.9,3.2,GOLD,eio(P(t,7.2,8.4)),700);
+ $('Bs').innerHTML=h;};
+R.C=(t,d)=>{ap($('Ck'),t,.1,.3,10);ap($('Cf'),t,3,.4,10);let h='';const cx=540,cy=270,r=230,k=eio(P(t,2.6,3.8)),a=2*Math.PI*.48*k;
+ h+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#1c2430"/>`;
+ if(k>0){const x=cx+r*Math.sin(a),y=cy-r*Math.cos(a);h+=`<path d="M${cx} ${cy} L${cx} ${cy-r} A${r} ${r} 0 ${a>Math.PI?1:0} 1 ${x} ${y} Z" fill="${GOLD}"/>`}
+ h+=`<text x="${cx+110}" y="${cy+20}" text-anchor="middle" font-family="Archivo Black" font-size="96" fill="#0b0f14" opacity="${P(t,3.6,4.0)}">48%</text>`;
+ h+=`<text x="${cx-120}" y="${cy+20}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="${CREAM}" opacity="${P(t,4.4,4.8)}">VA A CHI</text><text x="${cx-120}" y="${cy+56}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="${CREAM}" opacity="${P(t,4.4,4.8)}">TE LO VENDE</text>`;
+ $('Cs').innerHTML=h;pop($('Cr'),t,7.4,.45);pop($('Cx'),t,10.5,.45,-8,-3);};
+R.D=(t,d)=>{ap($('Dk'),t,.1,.3,10);pop($('Da'),t,1.4,.45);ap($('Df'),t,3,.4,10);let h='';const yb=560;
+ const pod=(x,h0,rank,label,c,ic,t0)=>{const k=eback(P(t,t0,t0+.45));const hh=h0*cl(k);return `<g opacity="${cl(k*3)}"><rect x="${x-140}" y="${yb-hh}" width="280" height="${hh}" rx="12" fill="${c}"/><text x="${x}" y="${yb-hh+90}" text-anchor="middle" font-family="Archivo Black" font-size="80" fill="#0e1118">${rank}</text><text x="${x}" y="${yb-hh-80}" text-anchor="middle" font-size="70">${ic}</text><text x="${x}" y="${yb-hh-20}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="26" fill="${CREAM}">${label}</text></g>`};
+ h+=pod(540,330,'1°','INDIPENDENTI',LIME,'🧭',8.7);
+ h+=pod(230,230,'2°','GRUPPI BANCARI',CY,'🏦',6.4);
+ h+=pod(850,150,'3°','ASSICURAZIONI',GOLD,'🛡️',10.5);
+ h+=`<line x1="60" y1="${yb}" x2="1020" y2="${yb}" stroke="${CREAM}" stroke-width="4"/>`;
+ $('Ds').innerHTML=h;};
+R.E=(t,d)=>{pop($('Ea'),t,.2,.45);let h='';const cx=320,cy=270,r=210;
+ const sl=(a0,a1,c,k)=>{if(k<=0)return '';const b=a0+(a1-a0)*k;const p=a=>[cx+r*Math.sin(a),cy-r*Math.cos(a)];const [x0,y0]=p(a0),[x1,y1]=p(b);return `<path d="M${cx} ${cy} L${x0} ${y0} A${r} ${r} 0 ${b-a0>Math.PI?1:0} 1 ${x1} ${y1} Z" fill="${c}"/>`};
+ const T=2*Math.PI;h+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#1c2436"/>`;
+ h+=sl(0,T*2/3,CY,eio(P(t,2.5,3.6)))+sl(T*2/3,T*(2/3+1/4),RED,eio(P(t,7.0,7.8)));
+ h+=`<g opacity="${P(t,4.8,5.2)}"><rect x="580" y="110" width="36" height="36" fill="${CY}"/><text x="630" y="140" font-family="Archivo Black" font-size="40" fill="${CY}">~2/3</text><text x="580" y="190" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="${CREAM}">VENDITA ALLO</text><text x="580" y="226" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="${CREAM}">SPORTELLO</text></g>`;
+ h+=`<g opacity="${P(t,7.0,7.4)}"><rect x="580" y="300" width="36" height="36" fill="${RED}"/><text x="630" y="330" font-family="Archivo Black" font-size="40" fill="${RED}">~1/4</text><text x="580" y="380" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="${CREAM}">CONFLITTI DI</text><text x="580" y="416" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="${CREAM}">INTERESSE</text></g>`;
+ $('Es').innerHTML=h;words($('Et'),t,8.5,.1);};
+R.F=(t,d)=>{pop($('Fb'),t,4.6,.45);ap($('Fk'),t,8.2,.35,10);ap($('Ff'),t,9,.4,10);let h='';const k=P(t,9.4,10.8);
+ for(let i=0;i<10;i++){const x=120+i*93,on=(i+1)<=Math.ceil(9.7*k)&&k>0,c=i===9?(k>=1?'linear':'none'):'';
+  const fill=i<9?(on?RED:'#3a2a2a'):'#3a2a2a';
+  h+=`<g transform="translate(${x} 120)"><rect x="-34" y="-70" width="68" height="140" rx="10" fill="${fill}"/>`;
+  if(i===9&&k>=1)h+=`<rect x="-34" y="-70" width="68" height="${140*.7}" rx="10" fill="${RED}"/>`;
+  h+=`<text y="14" text-anchor="middle" font-size="40">📉</text></g>`}
+ $('Fs').innerHTML=h;pop($('Fn'),t,10.9,.45);ap($('Fn2'),t,11.6,.35,10);};
+R.G=(t,d)=>{ap($('Gk'),t,.2,.3,10);ap($('Gk2'),t,3.6,.3,10);ap($('Gf'),t,4,.4,10);let h='';const yb=600,S=560/60000;
+ const col=(x,v,lab,c,t0,t1,tl)=>{const k=eio(P(t,t0,t1)),hh=v*S*k;return `<g opacity="${cl(P(t,t0-.2,t0)*3)}"><rect x="${x-110}" y="${yb-hh}" width="220" height="${hh}" rx="14" fill="${c}"/><text x="${x}" y="${yb-hh-24}" text-anchor="middle" font-family="Archivo Black" font-size="52" fill="${c}" opacity="${P(t,tl,tl+.3)}">${fmt(v)} €</text><text x="${x}" y="${yb+50}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="${CREAM}">COSTI ${lab}</text></g>`};
+ h+=col(220,54271,'0,2%',LIME,9.6,11.4,11.4)+col(540,32434,'2%',GOLD,13.4,14.4,14.4)+col(860,25727,'2,8%',RED,15.9,16.6,16.6);
+ h+=`<line x1="60" y1="${yb}" x2="1020" y2="${yb}" stroke="${CREAM}" stroke-width="4"/>`;
+ $('Gs').innerHTML=h;};
+const item=(n,a,b,c,t,t0)=>{const k=eback(P(t,t0,t0+.45)),o=cl(P(t,t0,t0+.25));return `<div style="width:880px;opacity:${o};transform:scale(${.85+.15*k});background:#141a22;border-left:12px solid ${c};border-radius:18px;padding:20px 28px;text-align:left;display:flex;gap:24px;align-items:center"><div class="bold" style="font-size:64px;color:${c}">${n}</div><div><div class="bold" style="font-size:44px;color:#fff">${a}</div><div class="mono" style="font-size:26px;font-weight:700;color:#bdb3a6">${b}</div></div></div>`};
+R.H=(t,d)=>{pop($('Ha'),t,.2,.45);$('Hl').style.transform='translateX(-50%)';
+ $('Hl').innerHTML=item('1','COSTO TOTALE ANNUO','scritto nel documento KID',LIME,t,2.7)+item('2','IL BENCHMARK','l\'indice con cui confrontarlo',CY,t,6.0)+item('3','RENDIMENTO NETTO','rispetto al benchmark, dopo i costi',GOLD,t,8.0);
+ ap($('Hd'),t,11.4,.4,10);};
+R.Z=(t,d)=>{pop($('Za'),t,.2,.45);$('Zl').style.transform='translateX(-50%)';
+ const ch=(s,c,t0)=>`<div class="bold" style="opacity:${cl(P(t,t0,t0+.25))};transform:scale(${.8+.2*eback(P(t,t0,t0+.4))});font-size:44px;color:#0b0f14;background:${c};padding:14px 26px 6px;border-radius:14px">${s}</div>`;
+ $('Zl').innerHTML=ch('🏦 BANCA',CY,1.7)+ch('🛡️ ASSICURAZIONE',GOLD,2.6)+ch('🧭 GESTORE',LIME,3.7)+ch('🛠️ FAI DA TE',CREAM,5.1);
+ ap($('Zb'),t,.8,.4,10);pop($('Zs'),t,6.0,.45);};
+</script></body></html>
