@@ -25,3 +25,14 @@ Colonna "Voce" = testo inviato alla voce (grafia fonetica da PRONUNCIA.md).
 | F | Cosa guardare: il diciassette dicembre la decisione e le nuove previsioni della bi-ci-è. Poi l'Èuribor e il prezzo dell'energia. | Checklist 3 voci |
 | G | Sono scenari, non certezze. Prima di cambiare mutuo, chiedi un'offerta scritta e confronta il Taeg. Questo non è un consiglio finanziario. | Disclaimer |
 | H | Salva il video, e scrivimi: il tuo mutuo è fisso o variabile? | Salva + commento |
+
+
+## Aggiornamento 20/12/2026 — dopo la decisione del 17/12 (sostituisce Video 1 A–E e Video 2 F)
+| Sez. | Voce |
+|---|---|
+| 1A | Il diciassette dicembre la bi-ci-è ha alzato di nuovo i tassi. Il tasso sui depositi sale al due virgola settantacinque per cento: è il terzo rialzo del duemilaventisei, dopo giugno e settembre. |
+| 1B | Il motivo è l'inflazione. A novembre, nell'area euro, era al tre virgola sette per cento: quasi il doppio dell'obiettivo del due. E in Italia è al cinque virgola sei. |
+| 1C | E non scenderà in fretta. Secondo le nuove previsioni della bi-ci-è, l'inflazione resterà intorno al tre per cento anche nel duemilaventisette, e tornerà al due per cento solo nel duemilaventinove. |
+| 1D | I nuovi tassi valgono dal ventitré dicembre. Ma l'Èuribor a tre mesi, a cui sono legati molti mutui variabili, si era già mosso: dal due per cento di inizio anno a quasi il due virgola novantatré del diciotto dicembre. |
+| 1E | E adesso? Lagarde non si è impegnata su nuovi rialzi. Ma per i mercati c'è quasi il sessanta per cento di probabilità che i tassi arrivino al tre per cento entro marzo. E a febbraio Lagarde lascerà la presidenza della bi-ci-è. |
+| 2F | Cosa guardare adesso: la prossima riunione della bi-ci-è, a inizio febbraio, poi l'Èuribor e il prezzo dell'energia. |

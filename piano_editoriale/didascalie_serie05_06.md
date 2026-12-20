@@ -39,24 +39,25 @@ Contenuto informativo, non è consulenza finanziaria.
 
 ---
 
-## Serie 6 · BCE del 17 dicembre — Parte 1 (11 dicembre)
-Giovedì 17 dicembre la BCE decide sui tassi. Ecco dove siamo 📈
+## Serie 6 · La BCE alza i tassi — Parte 1 (aggiornata il 20/12, ore 13:00)
+La BCE ha alzato i tassi al 2,75%. Dal 23 dicembre cosa cambia 📈
 
-▪️ Tasso sui depositi al 2,50%: nel 2026 è salito due volte, a giugno (2,25%) e a settembre (2,50%).
-▪️ Il 29 ottobre la BCE ha lasciato tutto fermo, ma l'inflazione dell'area euro è al 4%: il doppio dell'obiettivo del 2%.
-▪️ Per il 17 dicembre i mercati si aspettano un altro rialzo di 0,25 punti, al 2,75%. È un'attesa, non una certezza.
-▪️ L'Euribor a 3 mesi, a cui sono legati molti mutui variabili, è passato dal 2,03% di inizio anno al 2,85% del 20 novembre.
-▪️ Christine Lagarde lascerà la presidenza della BCE il 7 febbraio 2027, prima della scadenza del mandato (ottobre 2027).
+▪️ 17 dicembre: tasso sui depositi dal 2,50% al 2,75% (+0,25). È il terzo rialzo del 2026, dopo giugno e settembre. I nuovi tassi valgono dal 23 dicembre.
+▪️ Il motivo è l'inflazione: area euro al 3,7% a novembre (stima flash Eurostat), quasi il doppio dell'obiettivo del 2%. Italia al 5,6%.
+▪️ Le nuove previsioni BCE: inflazione al 3,1% nel 2026 e nel 2027, 2,3% nel 2028, 2,0% solo nel 2029.
+▪️ L'Euribor a 3 mesi, a cui sono legati molti mutui variabili, si era già mosso: dal 2,03% di inizio anno al 2,93% del 18 dicembre.
+▪️ E adesso? Lagarde non si è impegnata su nuovi rialzi. Dopo la riunione i mercati stimavano circa il 58% di probabilità di tassi al 3% entro marzo. Il 7 febbraio 2027 Lagarde lascia la presidenza della BCE.
 
-👉 Quanto può cambiare la rata del tuo mutuo? I numeri nella parte 2.
+👉 Quanto cambia la rata del tuo mutuo? I numeri nella parte 2, stasera alle 20.
 
-Fonti: BCE (comunicati 10/09 e 29/10/2026, calendario riunioni), Eurostat, Irish Times (15/11/2026), euribor-rates.eu (dati EMMI).
+Fonti: BCE (decisione e proiezioni del 17/12/2026), Eurostat (stima flash 1/12/2026), euribor-rates.eu (dati EMMI), ANSA, Sky TG24, Forbes Italia.
+Contenuto informativo, non è consulenza finanziaria.
 
 #BCE #Tassi #Mutuo #Euribor #Economia
 
 ---
 
-## Serie 6 · BCE del 17 dicembre — Parte 2 (12 dicembre)
+## Serie 6 · La BCE alza i tassi — Parte 2 (ore 20:00)
 +0,25% sul mutuo variabile: quanto pesa davvero sulla rata? Facciamo i conti 🧮
 
 01 Variabile: la rata segue l'Euribor, sale e scende. Fisso: la rata resta uguale fino all'ultima.
@@ -65,7 +66,7 @@ Fonti: BCE (comunicati 10/09 e 29/10/2026, calendario riunioni), Eurostat, Irish
    Formula: Rata = C · i / (1 − (1+i)^−n), con i = TAN/12 e n = 300 rate.
 04 L'Euribor spesso si muove prima della BCE, perché anticipa le attese. Chi ha già il fisso non vede cambiare nulla; per i nuovi fissi la media di ottobre era al 3,62%.
 05 L'altro lato: salgono anche i rendimenti dei conti deposito (alcune offerte a 12 mesi fino al 3,5% lordo).
-06 Cosa guardare: decisione e nuove previsioni BCE del 17/12, Euribor, prezzo dell'energia.
+06 Cosa guardare: la prossima riunione BCE a inizio febbraio, l'Euribor, il prezzo dell'energia.
 
 Sono scenari, non certezze. Prima di cambiare mutuo chiedi un'offerta scritta e confronta il TAEG.
 Hai perso la parte 1? È nel profilo.
