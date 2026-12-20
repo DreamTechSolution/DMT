@@ -31,3 +31,8 @@ Fonti: ricerca del 20/12 (vedi colonna Fonte). "aperta" = fonte primaria letta; 
 - Lo studio Banca d'Italia usa dati 2006–2017 (pubblicato nel 2020): è l'unico che separa banche e indipendenti in Italia. Un altro studio mondiale (Journal of Finance 2018) trova −0,92% l'anno per i fondi delle banche.
 - Nello studio i costi dei fondi delle banche NON erano più alti di quelli degli indipendenti: la differenza di rendimento viene da vendita e conflitti di interesse.
 - SPIVA: pagina S&P bloccata, cifra da fonti secondarie (97% Europa, 10 anni). In voce "oltre nove su dieci".
+
+---
+## Versione finale registrata (20/12/2026)
+Aggiunta interesse composto (parte 1 scene F–G; parte 2 scena G "al contrario"). Testi esatti della voce in `serie17_trading/testi1.tsv` e `testi2.tsv`.
+Riformulazioni per pronuncia: 1A "Il trading vuol dire…" (evita "Fare"→"fair"); 2B "Le assicurazioni vendono anche polizze…" (evita "polizie").
