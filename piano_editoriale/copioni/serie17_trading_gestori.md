@@ -36,3 +36,7 @@ Fonti: ricerca del 20/12 (vedi colonna Fonte). "aperta" = fonte primaria letta; 
 ## Versione finale registrata (20/12/2026)
 Aggiunta interesse composto (parte 1 scene F–G; parte 2 scena G "al contrario"). Testi esatti della voce in `serie17_trading/testi1.tsv` e `testi2.tsv`.
 Riformulazioni per pronuncia: 1A "Il trading vuol dire…" (evita "Fare"→"fair"); 2B "Le assicurazioni vendono anche polizze…" (evita "polizie").
+
+### Correzione 21/12/2026 — definizione di trading (parte 1, scena A)
+Vecchia (riduttiva, confondeva trading con day trading): "Il trading vuol dire comprare e vendere in fretta, anche nello stesso giorno…"
+Nuova: "Il trading è la compravendita di strumenti finanziari, come azioni, valute, materie prime e derivati, per guadagnare dalle variazioni di prezzo nel breve periodo: da pochi secondi a qualche mese. Il trader è chi esegue queste operazioni, per sé o per conto di altri."

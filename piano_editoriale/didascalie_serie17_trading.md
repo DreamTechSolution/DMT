@@ -10,7 +10,7 @@ Copertine: `serie17_trading/out/cover_serie17_parte{1,2}.jpg` · 4:5 `copertine_
 Lo sapevi? Il 97% di chi ha fatto day trading per almeno 300 giorni ha perso soldi. 📉
 
 In questo video:
-👉 cos'è il trading e chi è il trader (day, swing, professionista)
+👉 cos'è davvero il trading e chi è il trader (day, swing, professionista)
 👉 cosa dicono i numeri: studio sul Brasile e avvisi obbligatori sui CFD (74–89% dei conti in perdita)
 👉 perché investire è un'altra cosa: 1 $ del 1900 oggi vale oltre 120.000 $
 👉 come funziona l'interesse composto + la regola del 72
